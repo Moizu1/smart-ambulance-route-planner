@@ -1,0 +1,2 @@
+# No external libraries required.
+# Tkinter is part of the Python standard library in most installations.
